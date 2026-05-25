@@ -1,0 +1,100 @@
+name,Rating,cuisines,cost,type
+Hotel Sai Deluxe,4.0,Indian/Continental,"~₹2,000–3,000",Veg & Non-veg
+Hotel Icon Inn,3.9,Indian/Continental,"~₹2,500–4,000",Veg & Non-veg
+Hotel Sky Avenue,4.4,Indian/Chinese/Continental,"~₹2,500–4,500",Veg & Non-veg
+Hotel Great Maratha,4.0,Indian/Multi,"~₹3,000–5,000",Veg & Non-veg
+Hotel Pearl,3.9,Indian/Local,"~₹1,800–3,000",Veg & Non-veg
+Hotel Ambassador,3.8,Indian/Local,"~₹1,800–3,000",Veg & Non-veg
+COCOON HOTEL SANGLI,4.3,Multi-Cuisine,"~₹3,000–5,000",Veg & Non-veg
+Hotel Season 4,3.9,Indian/Multi,"~₹2,000–3,500",Veg & Non-veg
+Hotel GREAT VIEW,4.9,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+Effotel by Sayaji,5.0,Multi-Cuisine,"~₹8,000+",Veg & Non-veg
+O'NEST ELITE,4.6,Multi-Cuisine,"~₹2,500–4,500",Veg & Non-veg
+O'NEST Pearl,4.7,Multi-Cuisine,"~₹3,000–5,000",Veg & Non-veg
+Hotel Sukhrup Sangli,4.2,Indian/Local,"~₹1,800–3,000",Veg & Non-veg
+Hotel The Lotus Residency,3.6,Indian/Local,"~₹2,200–3,500",Veg & Non-veg
+Hotel Sai Prarthana,3.5,Indian/Local,"~₹1,500–2,500",Veg & Non-veg
+Hotel New Pride - Sangli,3.5,Indian/Local,"~₹1,500–2,800",Veg & Non-veg
+ASIAN INTERNATIONAL HOTEL,4.2,Indian/Asian,"~₹2,000–3,000",Veg & Non-veg
+Hotel Krishna International,3.7,Indian/Local,"~₹1,800–3,000",Veg & Non-veg
+Hotel United 21,4.0,Indian/Local,"~₹2,000–3,500",Veg & Non-veg
+Hotel Central Avenue,4.2,Indian/Local,"~₹1,800–3,000",Veg & Non-veg
+Hotel Royal Residency Executive,3.4,Indian/Local,"~₹1,500–2,000",Veg & Non-veg
+Hotel Sukhurup,4.0,Indian/Local,"~₹2,000–3,000",Veg & Non-veg
+Hotel O2 / O2 Hotel,4.3,Indian/Multi,"~₹2,200–3,500",Veg & Non-veg
+Hotel Devgiri (Pure Veg),4.8,Vegetarian only,"~₹1,600–2,800",Veg only
+Hotel Kuber (Pure Veg),4.9,Vegetarian only,"~₹1,500–2,500",Veg only
+Hotel Aditi Pure Veg,4.9,Vegetarian,"~₹1,500–2,500",Veg only
+Hotel Divya Exclusive (Pure Veg),4.8,Vegetarian,"~₹1,600–2,800",Veg only
+Hotel Real Hanuman Resto (Veg),4.5,Vegetarian,"~₹1,500–2,500",Veg only
+Hotel Aditi (Veg),4.9,Indian Veg,"~₹1,500–2,500",Veg only
+Hotel Natraj Annexe,4.3,Indian/Asian,"~₹1,800–3,000",Veg & Non-veg
+Hotel New Rohini,4.2,Indian/Vegetarian,"~₹1,800–2,800",Veg & Non-veg
+Hotel Utkarsha Family Resto,4.3,Indian & Local,"~₹1,800–3,000",Veg & Non-veg
+Hotel Woodland Family Resto Bar,4.2,Indian/Local,"~₹1,800–3,000",Veg & Non-veg
+Hotel Uday Deluxe,4.1,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+Hotel Shri Durgaprasad,4.1,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+Hotel New Ratna Deluxe,4.2,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+Celebrations Family Resto & Bar,4.2,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+Golden Resto Bar & Wines,4.5,Indian/Local,"~₹1,800–3,000",Veg & Non-veg
+S.S. Resto Bar,4.2,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+Star Bar,4.2,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+National Deluxe Bar,4.1,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+Hotel Harish,4.1,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+Hotel Dimond,3.9,Indian/Local,"~₹1,500–2,500",Veg & Non-veg
+K-LOUNGE (Hotel + Eatery),4.3,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+New Diamond Resto Bar,4.2,Indian/Local,"~₹1,800–2,800",Veg & Non-veg
+Hotel Sarovar,4.1,Indian/Local,"~₹1,800–3,000",Veg & Non-veg
+Hotel Panchratna,4.0,Indian/Local,"~₹1,800–3,000",Veg & Non-veg
+24K (Hotel + Bar),4.4,Indian/Local,"~₹2,000–3,000",Veg & Non-veg
+FOMO (Hotel + Restaurant),4.0,Indian/Local,"~₹2,000–3,000",Veg & Non-veg
+Hotel Navratna,4.1,Indian/Local,"~₹1,800–3,000",Veg & Non-veg
+The Fern Kolhapur,4.5,Multi-cuisine,~₹4000–7000,Veg & Non-veg
+Sayaji Kolhapur,4.4,Indian/Chinese/Continental,~₹3000–6000,Veg & Non-veg
+Regenta Place Raysons,4.3,Multi-cuisine,~₹2500–5000,Veg & Non-veg
+Hotel Vrishali Executive,4.2,Indian/Chinese,~₹2500–4500,Veg & Non-veg
+Hotel Atria,4.0,Indian,~₹1600–2200,Veg & Non-veg
+Hotel Atharv,4.1,Indian/Chinese,~₹2300–2800,Veg & Non-veg
+Hotel Ayodhya,4.0,Indian,~₹1800–2500,Veg & Non-veg
+Hotel Chaitali,4.2,Multi-cuisine,~₹3000–3500,Veg & Non-veg
+Citrus Hotel Kolhapur,4.3,Multi-cuisine,~₹2500–5000,Veg & Non-veg
+Hotel Classic Midtown,3.9,Indian,~₹1300–1700,Veg & Non-veg
+Hotel Darshan,3.8,Indian,~₹1400–3000,Veg & Non-veg
+Hotel Radiant,4.1,Multi-cuisine,~₹2500–4000,Veg & Non-veg
+Hotel Grand Indu,4.0,Indian,~₹2000–3500,Veg & Non-veg
+Hotel Triveni,3.9,Indian,~₹1500–3000,Veg & Non-veg
+Hotel K Tree,4.2,Multi-cuisine,~₹2500–4500,Veg & Non-veg
+Hotel 3 Leaves,4.3,Multi-cuisine,~₹3000–5000,Veg & Non-veg
+Hotel Shlok,4.1,Indian/Chinese,~₹2500–4000,Veg & Non-veg
+Hotel Pavner,4.0,Indian,~₹2000–3500,Veg & Non-veg
+Hotel Silver Oak,4.2,Multi-cuisine,~₹2500–4500,Veg & Non-veg
+Hotel Ramkrishna,4.0,Indian,~₹2000–3000,Veg & Non-veg
+Hotel Basalt,4.3,Continental/Italian,~₹3000–5000,Veg & Non-veg
+Hotel Opal,4.1,Indian,~₹2000–3500,Veg & Non-veg
+Hotel Parakh,4.0,Indian,~₹2000–3000,Veg & Non-veg
+Hotel Padma Guest House,3.8,Indian,~₹1500–2500,Veg & Non-veg
+Hotel Manik,4.0,Indian,~₹1800–3000,Veg & Non-veg
+Hotel Dehaati,4.1,Indian (Kolhapuri),~₹2000–3500,Veg & Non-veg
+Hotel Krishna Deluxe,4.2,Indian,~₹2000–3500,Veg & Non-veg
+Hotel Rajdhani,3.9,Indian,~₹1500–2500,Veg & Non-veg
+Hotel Awati,3.8,Indian,~₹1500–2500,Veg & Non-veg
+Hotel Metro,4.0,Indian,~₹2000–3000,Veg & Non-veg
+Hotel K Square,4.1,Multi-cuisine,~₹2500–4000,Veg & Non-veg
+Hotel Yatri,3.8,Indian,~₹1200–2500,Veg & Non-veg
+Hotel Green Land,3.9,Indian,~₹1500–2500,Veg & Non-veg
+Hotel Elegant,4.0,Multi-cuisine,~₹2000–3500,Veg & Non-veg
+Hotel Crown Inn,4.1,Multi-cuisine,~₹2500–4000,Veg & Non-veg
+Hotel Tourist,3.7,Indian,~₹1200–2000,Veg & Non-veg
+Hotel Royal Treat,4.2,Multi-cuisine,~₹2500–4500,Veg & Non-veg
+Hotel Galaxy Inn,3.9,Indian,~₹1500–3000,Veg & Non-veg
+Hotel Center Point,4.0,Multi-cuisine,~₹2000–3500,Veg & Non-veg
+Hotel Gokul,4.1,Indian,~₹2000–3000,Veg & Non-veg
+Hotel Zorba,4.2,Multi-cuisine,~₹2500–4000,Veg & Non-veg
+Hotel Naivedyam,4.3,Pure Veg,~₹1500–3000,Veg Only
+Hotel Damini,4.0,Indian,~₹2000–3000,Veg & Non-veg
+Hotel Rajpurush,4.1,Indian,~₹2000–3500,Veg & Non-veg
+Hotel Lishan,4.0,Multi-cuisine,~₹2000–3500,Veg & Non-veg
+Hotel Trupti,3.9,Indian,~₹1500–2500,Veg & Non-veg
+Hotel Woodland,4.2,Multi-cuisine,~₹2500–4500,Veg & Non-veg
+Hotel Panchshil,3.8,Indian,~₹1500–2500,Veg & Non-veg
+Hotel Shree Pooja,4.0,Indian,~₹1800–3000,Veg & Non-veg
